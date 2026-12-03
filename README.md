@@ -95,6 +95,12 @@ codex mcp add postonce --env POSTONCE_API_KEY=your_api_key -- npx -y @postonce/m
 code --add-mcp '{"name":"postonce","command":"npx","args":["-y","@postonce/mcp"],"env":{"POSTONCE_API_KEY":"your_api_key"}}'
 ```
 
+#### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=postonce&config=%7B%22url%22%3A%22https%3A%2F%2Fpostonce.to%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
+One click adds the hosted server (`https://postonce.to/mcp`); Kiro then asks you to sign in to PostOnce. No API key.
+
 #### Windsurf and other MCP clients
 
 Use the same `command`, `args` and `env` as above. This package is a standard `stdio` MCP server.
@@ -178,6 +184,12 @@ The tools come live from the hosted PostOnce MCP server, so new tools appear wit
 ## How it works
 
 `@postonce/mcp` runs locally over `stdio` and forwards every request to the hosted PostOnce MCP server at `https://postonce.to/mcp` with your API key. Your key stays on your machine and in requests to postonce.to. Revoke it any time in Preferences → API keys.
+
+## Privacy and support
+
+- Privacy policy: [postonce.to/privacy-policy](https://postonce.to/privacy-policy)
+- Terms: [postonce.to/tos](https://postonce.to/tos)
+- Support: [nigel@postonce.to](mailto:nigel@postonce.to) or [GitHub issues](https://github.com/postoncehq/mcp/issues)
 
 ## Related
 
