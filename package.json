@@ -1,0 +1,72 @@
+{
+  "name": "@postonce/mcp",
+  "version": "1.0.0",
+  "description": "MCP server for PostOnce. Crosspost and autopost to Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky and Pinterest from Claude, ChatGPT, Cursor, OpenAI Codex and other AI agents. Native posts through official APIs.",
+  "mcpName": "io.github.postoncehq/postonce",
+  "type": "module",
+  "bin": {
+    "postonce-mcp": "index.js"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "postonce",
+    "crosspost",
+    "crossposting",
+    "autopost",
+    "auto-post",
+    "repost",
+    "social-media",
+    "social-media-automation",
+    "social-media-scheduler",
+    "claude",
+    "claude-code",
+    "claude-desktop",
+    "anthropic",
+    "chatgpt",
+    "openai-codex",
+    "cursor",
+    "windsurf",
+    "ai-agents",
+    "ai-tools",
+    "llm-tools",
+    "instagram",
+    "instagram-reels",
+    "tiktok",
+    "youtube",
+    "youtube-shorts",
+    "linkedin",
+    "twitter",
+    "x",
+    "facebook",
+    "threads",
+    "bluesky",
+    "pinterest",
+    "publishing",
+    "automation"
+  ],
+  "homepage": "https://postonce.to/integrations/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/postoncehq/mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/postoncehq/mcp/issues"
+  },
+  "author": "PostOnce <nigel@postonce.to> (https://postonce.to)",
+  "license": "MIT"
+}
