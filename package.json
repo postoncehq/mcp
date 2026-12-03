@@ -1,7 +1,7 @@
 {
   "name": "@postonce/mcp",
-  "version": "1.0.0",
-  "description": "MCP server for PostOnce. Crosspost and autopost to Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky and Pinterest from Claude, ChatGPT, Cursor, OpenAI Codex and other AI agents. Native posts through official APIs.",
+  "version": "1.0.1",
+  "description": "MCP server for PostOnce. Crosspost and autopost to Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky, Pinterest, Farcaster, Nostr and Telegram from Claude, ChatGPT, Cursor, OpenAI Codex and other AI agents. Native posts through official APIs.",
   "mcpName": "io.github.postoncehq/postonce",
   "type": "module",
   "bin": {
@@ -56,6 +56,9 @@
     "threads",
     "bluesky",
     "pinterest",
+    "farcaster",
+    "nostr",
+    "telegram",
     "publishing",
     "automation"
   ],

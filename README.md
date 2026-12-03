@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg?style=flat-square)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/postoncehq/mcp?style=flat-square)](https://github.com/postoncehq/mcp)
 
-Official [Model Context Protocol](https://modelcontextprotocol.io) server for [PostOnce](https://postonce.to). Let [Claude Code](https://docs.claude.com/en/docs/claude-code/overview), [Claude Desktop](https://claude.ai/download), [Cursor](https://cursor.com), [OpenAI Codex](https://openai.com/codex/), Windsurf, VS Code and any other MCP client **crosspost and autopost to 9 platforms: Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky and Pinterest**, in plain English.
+Official [Model Context Protocol](https://modelcontextprotocol.io) server for [PostOnce](https://postonce.to). Let [Claude Code](https://docs.claude.com/en/docs/claude-code/overview), [Claude Desktop](https://claude.ai/download), [Cursor](https://cursor.com), [OpenAI Codex](https://openai.com/codex/), Windsurf, VS Code and any other MCP client **crosspost and autopost to 12 platforms: Instagram, TikTok, YouTube, LinkedIn, X (Twitter), Facebook, Threads, Bluesky and Pinterest through their official APIs, plus Farcaster, Nostr and Telegram**, in plain English.
 
 One request publishes a native post to every account you pick. One workflow autoposts every new video from one account to all the others. Everything goes through each network's official API: no scraping, no browser automation, no developer apps to register.
 
@@ -166,6 +166,7 @@ The tools come live from the hosted PostOnce MCP server, so new tools appear wit
 - **Threads**: text, images, video and carousels
 - **Bluesky**: text, images and video
 - **Pinterest**: pins, carousels and video pins
+- **Farcaster, Nostr and Telegram**: text and media posts
 
 ## Configuration
 
